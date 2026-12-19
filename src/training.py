@@ -35,7 +35,7 @@ def run(name, model, params):
         mlflow.log_metric("accuracy", accuracy_score(y_test, predictions))
         mlflow.log_metric("f1_score", f1_score(y_test, predictions))
         print(f"Model: {name}, Accuracy: {round(accuracy_score(y_test, predictions),3)}, F1 Score: {round(f1_score(y_test, predictions),3)}")
-
+        
 
 run("logreg", LogisticRegression(max_iter=500), {"model":"logreg", "C":1.0})
 run("rf_small", RandomForestClassifier(n_estimators=20, max_depth=3, random_state=42), {"model":"rf", "n_estimators":20, "max_depth":3})
