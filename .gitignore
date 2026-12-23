@@ -4,3 +4,4 @@
 mlflow.db
 *.joblib
 *.pkl
+tests/__pycache__/
